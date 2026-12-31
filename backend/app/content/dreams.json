@@ -1,0 +1,118 @@
+[
+  {
+    "id": "bike",
+    "name": "Bike",
+    "model_file": "web3d/src/world.js builders.bike",
+    "parts": [
+      {"name": "Frame", "share": 0.15},
+      {"name": "Wheels", "share": 0.35},
+      {"name": "Engine", "share": 0.55},
+      {"name": "Seat", "share": 0.7},
+      {"name": "Lights", "share": 0.85},
+      {"name": "Paint", "share": 1.0}
+    ],
+    "finale": "The engine roars and your bike rides off down the road."
+  },
+  {
+    "id": "scooter",
+    "name": "Scooter",
+    "model_file": "web3d/src/world.js builders.scooter",
+    "parts": [
+      {"name": "Body", "share": 0.2},
+      {"name": "Wheels", "share": 0.4},
+      {"name": "Engine", "share": 0.6},
+      {"name": "Seat", "share": 0.8},
+      {"name": "Mirrors", "share": 1.0}
+    ],
+    "finale": "Your scooter zips around the town square."
+  },
+  {
+    "id": "phone",
+    "name": "Phone",
+    "model_file": "web3d/src/world.js builders.phone",
+    "parts": [
+      {"name": "Body", "share": 0.25},
+      {"name": "Screen", "share": 0.5},
+      {"name": "Camera", "share": 0.75},
+      {"name": "Case", "share": 1.0}
+    ],
+    "finale": "The screen lights up and your phone flies into your hand."
+  },
+  {
+    "id": "laptop",
+    "name": "Laptop",
+    "model_file": "web3d/src/world.js builders.laptop",
+    "parts": [
+      {"name": "Base", "share": 0.25},
+      {"name": "Keyboard", "share": 0.5},
+      {"name": "Screen", "share": 0.75},
+      {"name": "Stickers", "share": 1.0}
+    ],
+    "finale": "The laptop opens and boots up with fireworks on screen."
+  },
+  {
+    "id": "trip",
+    "name": "Trip",
+    "model_file": "web3d/src/world.js builders.plane",
+    "parts": [
+      {"name": "Bags", "share": 0.25},
+      {"name": "Tickets", "share": 0.5},
+      {"name": "Plane", "share": 0.75},
+      {"name": "Runway lights", "share": 1.0}
+    ],
+    "finale": "The plane takes off into the sunset."
+  },
+  {
+    "id": "car",
+    "name": "Car",
+    "model_file": "web3d/src/world.js builders.car",
+    "parts": [
+      {"name": "Chassis", "share": 0.15},
+      {"name": "Wheels", "share": 0.3},
+      {"name": "Engine", "share": 0.5},
+      {"name": "Doors", "share": 0.65},
+      {"name": "Windows", "share": 0.8},
+      {"name": "Paint", "share": 1.0}
+    ],
+    "finale": "The headlights flash and your car drives out of the garage."
+  },
+  {
+    "id": "wedding",
+    "name": "Wedding",
+    "model_file": "web3d/src/world.js builders.wedding",
+    "parts": [
+      {"name": "Stage", "share": 0.2},
+      {"name": "Flowers", "share": 0.4},
+      {"name": "Lights", "share": 0.6},
+      {"name": "Feast", "share": 0.8},
+      {"name": "Music", "share": 1.0}
+    ],
+    "finale": "Lights, flowers and music fill the hall."
+  },
+  {
+    "id": "house",
+    "name": "House",
+    "model_file": "web3d/src/world.js builders.house",
+    "parts": [
+      {"name": "Foundation", "share": 0.15},
+      {"name": "Walls", "share": 0.35},
+      {"name": "Roof", "share": 0.55},
+      {"name": "Doors and windows", "share": 0.7},
+      {"name": "Paint", "share": 0.85},
+      {"name": "Garden", "share": 1.0}
+    ],
+    "finale": "The front door opens and the lights come on inside your house."
+  },
+  {
+    "id": "custom",
+    "name": "My own dream",
+    "model_file": "web3d/src/world.js builders.gift",
+    "parts": [
+      {"name": "Box", "share": 0.25},
+      {"name": "Wrapping", "share": 0.5},
+      {"name": "Ribbon", "share": 0.75},
+      {"name": "Bow", "share": 1.0}
+    ],
+    "finale": "The gift box bursts open with your dream inside."
+  }
+]

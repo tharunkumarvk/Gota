@@ -1,0 +1,362 @@
+[
+  {
+    "id": "why-save",
+    "order": 1,
+    "title": "Why save at all?",
+    "simple_words": [
+      "Saving means keeping some money aside today so you can use it later.",
+      "Every dream, like a bike or a trip, is just many small savings added up.",
+      "Save first, then spend what is left. Not the other way round."
+    ],
+    "keywords": ["save", "saving", "start", "begin", "why", "habit"],
+    "quiz": {
+      "question": "What is the easiest way to make saving happen?",
+      "options": ["Spend first, save what is left", "Save first, spend what is left", "Save only on festivals"],
+      "answer_index": 1,
+      "why": "If you save first, the money is safe before spending starts."
+    },
+    "unlocks": "Shiny paint"
+  },
+  {
+    "id": "safety-money",
+    "order": 2,
+    "title": "Safety money comes first",
+    "simple_words": [
+      "Safety money (an emergency fund) is money kept only for surprises, like a hospital bill or losing a job.",
+      "Many experts suggest keeping 3 to 6 months of your needs as safety money.",
+      "With safety money ready, a surprise doesn't force you to borrow or break your dream savings."
+    ],
+    "keywords": ["emergency", "fund", "safety", "money", "surprise", "job", "hospital", "months"],
+    "quiz": {
+      "question": "What is safety money for?",
+      "options": ["Shopping sales", "Surprises like a hospital bill", "Buying shares"],
+      "answer_index": 1,
+      "why": "Safety money is only for real emergencies."
+    },
+    "unlocks": "Golden foundation"
+  },
+  {
+    "id": "needs-wants",
+    "order": 3,
+    "title": "Needs and wants",
+    "simple_words": [
+      "A need is something you must have, like food, rent or a bus pass.",
+      "A want is nice to have, like a new game or eating out.",
+      "Cutting one small want each week can grow your dream much faster."
+    ],
+    "keywords": ["need", "needs", "want", "wants", "spend", "spending", "cut", "expenses"],
+    "quiz": {
+      "question": "Which one is a want?",
+      "options": ["Rent", "Groceries", "A new video game"],
+      "answer_index": 2,
+      "why": "You can live without the game, so it is a want."
+    },
+    "unlocks": "Racing stripes"
+  },
+  {
+    "id": "simple-budget",
+    "order": 4,
+    "title": "A simple budget: 50, 30, 20",
+    "simple_words": [
+      "A budget is a plan for your money before the month starts.",
+      "One easy rule: about 50 percent for needs, 30 percent for wants, and 20 percent for saving.",
+      "It's a starting point, not a law. Change the split to fit your life."
+    ],
+    "keywords": ["budget", "plan", "month", "salary", "50", "30", "20", "split", "rule"],
+    "quiz": {
+      "question": "In the 50, 30, 20 rule, what is the 20 percent for?",
+      "options": ["Saving", "Wants", "Rent"],
+      "answer_index": 0,
+      "why": "The 20 percent part goes to saving."
+    },
+    "unlocks": "Neon lights"
+  },
+  {
+    "id": "where-keep-safety",
+    "order": 5,
+    "title": "Where to keep safety money",
+    "simple_words": [
+      "Safety money must be easy to take out and must not drop in value.",
+      "Common homes for it are a savings account, a fixed deposit you can break, or a liquid fund.",
+      "Don't keep safety money in shares, because shares can fall just when you need the money."
+    ],
+    "keywords": ["keep", "where", "emergency", "safety", "savings", "account", "liquid", "deposit", "park"],
+    "quiz": {
+      "question": "Why not keep safety money in shares?",
+      "options": ["Shares are illegal", "Shares can fall when you need the money", "Shares pay too much"],
+      "answer_index": 1,
+      "why": "Safety money must be there in full when a surprise comes."
+    },
+    "unlocks": "Steel frame"
+  },
+  {
+    "id": "what-is-interest",
+    "order": 6,
+    "title": "What is interest?",
+    "simple_words": [
+      "Interest is a thank-you payment for letting a bank use your money.",
+      "If you keep 1,000 rupees at 7 percent a year, you earn 70 rupees in one year.",
+      "When you borrow, it flips: you pay interest to the lender."
+    ],
+    "keywords": ["interest", "rate", "earn", "bank", "percent", "returns"],
+    "quiz": {
+      "question": "1,000 rupees at 7 percent a year earns how much in one year?",
+      "options": ["7 rupees", "70 rupees", "700 rupees"],
+      "answer_index": 1,
+      "why": "7 percent of 1,000 is 70."
+    },
+    "unlocks": "Chrome wheels"
+  },
+  {
+    "id": "money-tree",
+    "order": 7,
+    "title": "The money tree: compounding",
+    "simple_words": [
+      "Compounding means you earn interest on your interest too, like a tree growing new branches.",
+      "1,000 rupees growing 10 percent a year becomes 1,100 after one year and 1,210 after two.",
+      "The longer you leave it, the faster it grows, so starting early matters more than starting big."
+    ],
+    "keywords": ["compound", "compounding", "grow", "growth", "tree", "long", "early", "time"],
+    "quiz": {
+      "question": "What makes compounding work best?",
+      "options": ["Time", "Luck", "Checking every day"],
+      "answer_index": 0,
+      "why": "The more years it has, the bigger the money tree grows."
+    },
+    "unlocks": "Money tree sapling"
+  },
+  {
+    "id": "inflation",
+    "order": 8,
+    "title": "Inflation: prices creep up",
+    "simple_words": [
+      "Inflation means prices rise over time.",
+      "If prices rise 6 percent in a year, something costing 100 rupees now costs 106 rupees next year.",
+      "Money that earns less than inflation slowly buys less, even if the number looks the same."
+    ],
+    "keywords": ["inflation", "prices", "rise", "costly", "value", "cpi"],
+    "quiz": {
+      "question": "If prices rise 6 percent, a 100 rupee item costs what next year?",
+      "options": ["94 rupees", "100 rupees", "106 rupees"],
+      "answer_index": 2,
+      "why": "100 plus 6 percent of 100 is 106."
+    },
+    "unlocks": "Speed boost trail"
+  },
+  {
+    "id": "fd-rd",
+    "order": 9,
+    "title": "Fixed and recurring deposits",
+    "simple_words": [
+      "A fixed deposit (FD) locks a lump of money in a bank for a set time at a set interest rate.",
+      "A recurring deposit (RD) lets you add a fixed amount every month, which suits small savers.",
+      "Breaking them early is usually allowed but may cut the interest a little."
+    ],
+    "keywords": ["fd", "fixed", "deposit", "rd", "recurring", "bank", "lock"],
+    "quiz": {
+      "question": "Which suits saving a small amount every month?",
+      "options": ["Recurring deposit", "Fixed deposit", "Credit card"],
+      "answer_index": 0,
+      "why": "An RD takes a fixed amount every month."
+    },
+    "unlocks": "Treasure chest"
+  },
+  {
+    "id": "deposit-insurance",
+    "order": 10,
+    "title": "Is my bank money safe?",
+    "simple_words": [
+      "In India, DICGC insures bank deposits up to 5 lakh rupees per depositor per bank.",
+      "This covers savings accounts, fixed deposits and recurring deposits, with interest counted inside the 5 lakh.",
+      "Money in different banks is insured separately."
+    ],
+    "keywords": ["safe", "bank", "insured", "insurance", "dicgc", "deposit", "lakh", "fail", "collapse"],
+    "quiz": {
+      "question": "Up to how much is insured per depositor per bank?",
+      "options": ["1 lakh rupees", "5 lakh rupees", "Unlimited"],
+      "answer_index": 1,
+      "why": "DICGC insures up to 5 lakh rupees per depositor per bank."
+    },
+    "unlocks": "Shield badge"
+  },
+  {
+    "id": "mutual-fund",
+    "order": 11,
+    "title": "What is a mutual fund?",
+    "simple_words": [
+      "A mutual fund pools money from many people and a manager invests it for them.",
+      "The price of one unit is called the NAV, and it changes every working day.",
+      "Different funds hold different things: shares, bonds or a mix, so their risk is different too."
+    ],
+    "keywords": ["mutual", "fund", "nav", "units", "invest", "investing", "pool"],
+    "quiz": {
+      "question": "What is the NAV of a mutual fund?",
+      "options": ["The price of one unit", "The manager's salary", "A tax"],
+      "answer_index": 0,
+      "why": "NAV is the price of one unit, worked out each working day."
+    },
+    "unlocks": "Turbo engine"
+  },
+  {
+    "id": "sip",
+    "order": 12,
+    "title": "What is a SIP?",
+    "simple_words": [
+      "A SIP (systematic investment plan) puts a fixed amount into a mutual fund every month.",
+      "When prices are low you get more units, and when they are high you get fewer, which evens things out.",
+      "A SIP builds a habit, but it is still an investment, so its value can go down as well as up."
+    ],
+    "keywords": ["sip", "systematic", "monthly", "invest", "mutual", "habit"],
+    "quiz": {
+      "question": "Can the value of a SIP go down?",
+      "options": ["No, never", "Yes, it can go up or down", "Only on Mondays"],
+      "answer_index": 1,
+      "why": "A SIP buys investments, and investments can fall."
+    },
+    "unlocks": "Rocket boosters"
+  },
+  {
+    "id": "index-fund",
+    "order": 13,
+    "title": "Index funds, simply",
+    "simple_words": [
+      "An index is a list of big companies, like the Nifty 50.",
+      "An index fund just copies that list instead of a manager picking shares.",
+      "Studies show most active fund managers fail to beat their index over 10 years, which is why many beginners like index funds."
+    ],
+    "keywords": ["index", "nifty", "sensex", "passive", "fund", "manager"],
+    "quiz": {
+      "question": "What does an index fund do?",
+      "options": ["Copies a list like the Nifty 50", "Picks hot tips daily", "Promises fixed returns"],
+      "answer_index": 0,
+      "why": "It simply copies the index."
+    },
+    "unlocks": "Garden path"
+  },
+  {
+    "id": "risk-and-time",
+    "order": 14,
+    "title": "Risk and time go together",
+    "simple_words": [
+      "Money you need soon should stay safe, because there is no time to recover from a fall.",
+      "Money for dreams many years away can take some ups and downs, because time can smooth them out.",
+      "Nobody can promise returns. Anyone who guarantees high returns is a warning sign."
+    ],
+    "keywords": ["risk", "time", "safe", "volatile", "years", "short", "long", "goal", "invest", "where"],
+    "quiz": {
+      "question": "Money for a phone you want in 6 months should be...",
+      "options": ["Kept safe", "Put in risky shares", "Spent now"],
+      "answer_index": 0,
+      "why": "Short time means no room to recover from a fall."
+    },
+    "unlocks": "Weather shield"
+  },
+  {
+    "id": "insurance-basics",
+    "order": 15,
+    "title": "Insurance: your shield",
+    "simple_words": [
+      "Health insurance pays big hospital bills so one illness doesn't wipe out your savings.",
+      "Term life insurance pays your family if you die, and it is usually the cheapest kind of life cover.",
+      "Insurance is protection, not an investment. Keep the two separate."
+    ],
+    "keywords": ["insurance", "health", "term", "life", "cover", "hospital", "policy", "shield"],
+    "quiz": {
+      "question": "What is insurance mainly for?",
+      "options": ["Protection", "Getting rich", "Paying less tax only"],
+      "answer_index": 0,
+      "why": "Insurance protects you from big money shocks."
+    },
+    "unlocks": "Force field"
+  },
+  {
+    "id": "loans-emi",
+    "order": 16,
+    "title": "Loans and EMIs",
+    "simple_words": [
+      "An EMI is the fixed amount you repay on a loan every month.",
+      "Before an EMI starts, like on an education loan, plan for it as a need in your budget.",
+      "Missing EMIs costs extra fees and hurts your credit score, so set reminders or autopay."
+    ],
+    "keywords": ["loan", "emi", "borrow", "education", "repay", "debt", "instalment"],
+    "quiz": {
+      "question": "What happens if you miss an EMI?",
+      "options": ["Nothing", "Extra fees and a lower credit score", "The loan is forgiven"],
+      "answer_index": 1,
+      "why": "Missed EMIs cost money and hurt your credit score."
+    },
+    "unlocks": "Autopilot badge"
+  },
+  {
+    "id": "credit-score",
+    "order": 17,
+    "title": "Your credit score",
+    "simple_words": [
+      "A credit score is a number that tells lenders how reliably you repay.",
+      "Paying bills and EMIs on time slowly raises it.",
+      "A good score helps you get loans at lower interest later, for example for a house."
+    ],
+    "keywords": ["credit", "score", "cibil", "lender", "repay", "card"],
+    "quiz": {
+      "question": "What raises a credit score?",
+      "options": ["Paying on time", "Having many cards", "Checking it daily"],
+      "answer_index": 0,
+      "why": "On-time payments show you are reliable."
+    },
+    "unlocks": "Star badge"
+  },
+  {
+    "id": "scams",
+    "order": 18,
+    "title": "Spot the scam",
+    "simple_words": [
+      "Never share an OTP, PIN or password with anyone, even if they say they are from your bank.",
+      "Guaranteed high returns, pressure to act now, and tips in chat groups are classic scam signs.",
+      "Check that any investment company is registered with SEBI or RBI before you pay anything."
+    ],
+    "keywords": ["scam", "fraud", "otp", "fake", "tips", "whatsapp", "telegram", "guaranteed", "cheat"],
+    "quiz": {
+      "question": "Someone from 'your bank' asks for your OTP. What do you do?",
+      "options": ["Share it quickly", "Never share it", "Share half of it"],
+      "answer_index": 1,
+      "why": "Real banks never ask for your OTP."
+    },
+    "unlocks": "Guard dog"
+  },
+  {
+    "id": "small-savings",
+    "order": 19,
+    "title": "Government small savings schemes",
+    "simple_words": [
+      "The government runs savings schemes like PPF, NSC and Sukanya Samriddhi through post offices and banks.",
+      "Their interest rates are set by the government and reviewed every quarter.",
+      "Some lock your money for years, like PPF, so they suit long-term dreams, not safety money."
+    ],
+    "keywords": ["ppf", "nsc", "sukanya", "post", "office", "government", "scheme", "small", "savings"],
+    "quiz": {
+      "question": "How often are small savings rates reviewed?",
+      "options": ["Every quarter", "Every 10 years", "Never"],
+      "answer_index": 0,
+      "why": "The government reviews them each quarter."
+    },
+    "unlocks": "Flag on the roof"
+  },
+  {
+    "id": "repo-rate",
+    "order": 20,
+    "title": "What the repo rate means for you",
+    "simple_words": [
+      "The repo rate is the rate at which the RBI lends money to banks.",
+      "When the RBI cuts it, loan and deposit rates often fall over time; when it raises it, they often rise.",
+      "So a repo rate change can slowly change your EMI and what your FD earns."
+    ],
+    "keywords": ["repo", "rbi", "rate", "cut", "hike", "news", "policy", "emi", "fd"],
+    "quiz": {
+      "question": "If the RBI cuts the repo rate, FD rates often...",
+      "options": ["Fall over time", "Double", "Stop forever"],
+      "answer_index": 0,
+      "why": "Banks often lower deposit rates after a cut."
+    },
+    "unlocks": "News radar"
+  }
+]

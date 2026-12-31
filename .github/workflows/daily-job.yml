@@ -1,0 +1,68 @@
+# The daily job: fetch prices and news, make and grade forecasts, update the
+# scorecard, then save the results in public-data/ with a git commit.
+#
+# Every git commit is a timestamp nobody can quietly change later, which is
+# what makes the forecast ledger trustworthy.
+#
+# When it runs (GitHub cron uses UTC):
+#   15:00 UTC = 20:30 in India: the full job, after fund prices are out
+#   every 4 hours: news cards only
+#
+# Free AI wording is optional. To turn it on, add your own free keys as
+# repository secrets (Settings > Secrets and variables > Actions):
+#   GROQ_API_KEY, or CLOUDFLARE_ACCOUNT_ID + CLOUDFLARE_API_TOKEN
+# Without them the job still runs and uses the official titles.
+name: Daily job
+
+on:
+  schedule:
+    - cron: "0 15 * * *"
+    - cron: "30 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      news_only:
+        description: "Only refresh the news cards"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write # so the job can commit public-data/
+
+concurrency:
+  group: daily-job # never run two at once (they'd fight over the ledger)
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r backend/requirements.txt
+
+      - name: Run the job
+        working-directory: backend
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ "${{ github.event.schedule }}" = "30 */4 * * *" ] || [ "${{ inputs.news_only }}" = "true" ]; then
+            python -m jobs.daily_job --news-only
+          else
+            python -m jobs.daily_job
+          fi
+
+      - name: Save the results
+        run: |
+          git config user.name "gota-daily-job"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public-data
+          if git diff --cached --quiet; then
+            echo "Nothing new today."
+          else
+            git commit -m "Daily data $(date -u +%Y-%m-%d)"
+            git push
+          fi

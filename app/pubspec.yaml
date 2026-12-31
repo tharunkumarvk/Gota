@@ -1,0 +1,29 @@
+# pubspec.yaml - the Flutter app's "shopping list".
+# It names the app, the packages it uses and the files it ships with.
+name: moneyproof
+description: "Gota: build your dream piece by piece by saving, in a 3D world."
+publish_to: "none" # never upload this to pub.dev by accident
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  webview_flutter: ^4.10.0 # shows the 3D world (a web page) inside the app
+  shared_preferences: ^2.3.2 # saves the player's progress on the phone
+  http: ^1.2.2 # talks to our FastAPI backend
+  flutter_tts: ^4.2.0 # reads lessons aloud
+  url_launcher: ^6.3.1 # opens a news card's official source
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/content/
+    - assets/world/

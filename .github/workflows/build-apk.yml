@@ -1,0 +1,57 @@
+# Builds the Android app (an .apk file you can install on your phone).
+# Free on GitHub Actions; you don't need Flutter on your own computer.
+#
+# After it finishes: open the run on GitHub > Artifacts > gota-apk,
+# download, unzip, copy the .apk to your phone and open it.
+name: Build APK
+
+on:
+  push:
+    paths: ["app/**", ".github/workflows/build-apk.yml"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      # 1. Build the 3D world into one html file.
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build the 3D world
+        working-directory: app/web3d
+        run: |
+          npm install
+          npm run build
+
+      # 2. Set up Java and Flutter.
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      # 3. Make the android/ folder and add our settings.
+      - name: Prepare Android project
+        run: |
+          flutter create . --platforms=android --project-name moneyproof --org com.gota
+          python3 scripts/prepare_android.py
+
+      # 4. Check, test, build.
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
+      - run: flutter test
+      - run: flutter build apk --release
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gota-apk
+          path: app/build/app/outputs/flutter-apk/app-release.apk

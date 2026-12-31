@@ -1,0 +1,15 @@
+{
+  "name": "moneyproof-world",
+  "private": true,
+  "version": "0.1.0",
+  "description": "The 3D dream world shown inside the Gota app (three.js, bundled into one HTML file)",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
